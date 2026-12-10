@@ -19,6 +19,8 @@ I have been working on web development for seven years, specializing in Python s
 - [Learning Domain-Driven Design](https://www.goodreads.com/book/show/57573212-learning-domain-driven-design) by Vladik Khononov
 - [A Philosophy of Software Design](https://www.goodreads.com/book/show/39996759-a-philosophy-of-software-design) by John Ousterhout
 - [Company Of One](https://www.goodreads.com/book/show/37570605-company-of-one) by Paul Jarvis
+- [AI Engineering](https://www.goodreads.com/en/book/show/216848047-ai-engineering) by Chip Huyen
+- [An Illustrated Guide to AI Agents](https://www.goodreads.com/book/show/250253546-an-illustrated-guide-to-ai-agents) by Maarten Grootendorst
 
 ## Experienced Tech Stacks
 
