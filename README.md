@@ -6,17 +6,9 @@ I have been working on web development for seven years, specializing in Python s
 
 ## Most Active Expertise
 
-- Domain-driven Design
-- Python 3.12, 3.13, 3.14
-- uv 0.11
-- Django 5.2
-- Django REST framework 3.16
-- FastAPI 0.117
-- pytest 8.4
-- Vue 3.5
-- Astro 5.11
-- Terraform 1.12
-- Google Cloud Platform 
+- Google Cloud 
+- Python / Django / FastAPI
+- Terraform
 
 ## Favorite Books Read ≥2 Times
 
